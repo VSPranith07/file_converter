@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+python-docx
+python-pptx
+reportlab
+markdown
+pdfplumber
+pytesseract
+beautifulsoup4
+requests
+openai-whisper
+openai
+pydantic
+aiofiles
